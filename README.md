@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Chandra+Kiran+%F0%9F%91%8B;AI+%26+ML+Engineering+Student;HPE+Intern+%7C+Cloud+%26+Infrastructure;Building+Intelligent+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Lepakshi+Mahammad+Sameer%F0%9F%91%8B;+%26+DataScience+Engineering+Student;HPE+Intern+%7C+Cloud+%26+Infrastructure;Building+Intelligent+Systems)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/lepakshi-mahammad-sameer-engineering-student/">
@@ -26,7 +26,7 @@
 
 ## About Me
 
-B.Tech CSE (AI & ML) student · HPE Intern · AI & Cloud enthusiast
+B.Tech CSE (Data Science) student · HPE Intern · AI & Cloud enthusiast
 
 - 🔭 Interning at **Hewlett Packard Enterprise** — cloud, virtualization & data center infra
 - 🤖 Passionate about **AI, ML, Deep Learning & Computer Vision**
