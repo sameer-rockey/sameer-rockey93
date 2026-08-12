@@ -1,223 +1,192 @@
-# Hi 👋, I'm Sameer
+<div align="center">
 
-### Software Engineering Intern @ HPE | CSE (Data Science) Student | Agentic AI & Enterprise AI Developer
+<!-- Typing SVG -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Chandra+Kiran+%F0%9F%91%8B;AI+%26+ML+Engineering+Student;HPE+Intern+%7C+Cloud+%26+Infrastructure;Building+Intelligent+Systems)](https://git.io/typing-svg)
 
-I'm a **Computer Science Engineering (Data Science)** student and currently working as a **Software Engineering Intern at Hewlett Packard Enterprise (HPE)** in Bengaluru.
+<p>
+  <a href="https://www.linkedin.com/in/lepakshi-mahammad-sameer-engineering-student/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/sameer-rockey">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:sameerlepakshi93@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://your-portfolio.dev">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-My current focus is on building **Enterprise AI systems, Agentic AI platforms, RAG applications, backend APIs, and data-center monitoring solutions**. I enjoy understanding how AI systems work beyond the model itself — including agent orchestration, SDK design, APIs, infrastructure, observability, and deployment.
+<img src="https://komarev.com/ghpvc/?username=sameer-rockey&style=flat-square&color=2F81F7&label=Profile+Views" />
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 💼 Currently working as a **Software Engineering Intern at HPE**
-- 🤖 Exploring **Agentic AI, AI Agents & Enterprise AI Platforms**
-- 🧠 Working with **NVIDIA NeMo/NIM and OpenClaw**
-- 📚 Building **Retrieval-Augmented Generation (RAG)** applications
-- ⚡ Developing backend services using **Python & FastAPI**
-- 🏗️ Interested in **AI platform architecture and SDK design**
-- 📊 Experienced with **data-center monitoring and log analytics**
-- 🐳 Working with **Docker, Linux, WSL and enterprise environments**
-- 🌱 Continuously learning about **LLMs, AI infrastructure and distributed systems**
-- 🎯 Goal: Build scalable AI systems that solve real-world enterprise problems
+B.Tech CSE (AI & ML) student · HPE Intern · AI & Cloud enthusiast
+
+- 🔭 Interning at **Hewlett Packard Enterprise** — cloud, virtualization & data center infra
+- 🤖 Passionate about **AI, ML, Deep Learning & Computer Vision**
+- 🛠️ Building projects across AI, cybersecurity & backend systems
+- ⚡ Fun fact: I built an AI that detects deepfakes — because seeing isn't always believing
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Web Technologies**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**AI & Machine Learning**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+
+---
+
+## 📚 Currently Learning
+
+![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
+![Virtualization](https://img.shields.io/badge/Virtualization-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Backend Dev](https://img.shields.io/badge/Backend%20Dev-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Advanced ML](https://img.shields.io/badge/Advanced%20ML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+> Currently at HPE, hands-on with **Compute, Storage & Network Virtualization**, **Servers & Switches**, **Leaf-Spine Topology**, and **Data Center Architecture**.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 Modular Enterprise AI Agent Platform
-
-An extensible enterprise platform designed to allow multiple AI agents to plug into a common ecosystem through a standardized SDK and execution layer.
-
-**Key Features**
-- Modular Agent SDK
-- Agent Registry
-- Dynamic Agent Discovery
-- Agent Execution Engine
-- Multi-Agent Workflows
-- Plugin Architecture
-- REST API layer
-- Agent capability definitions
-- Enterprise-oriented architecture
-- OpenClaw runtime integration
-- NVIDIA NeMo/NIM intelligence layer
-
-**Agents Developed**
-- 🧠 Planner Agent
-- 🐙 GitHub Agent
-- 🛡️ Security Agent
-- 🔄 Workflow Agent
-- 🌐 Gateway Agent
-- 🔊 Echo Agent
-
-**Tech Stack**
-
-`Python` `FastAPI` `OpenClaw` `NVIDIA NeMo/NIM` `REST API` `Plugin Architecture` `Git`
-
----
-
-### 📚 Enterprise RAG Chatbot
-
-A local **Retrieval-Augmented Generation system** designed to answer questions using enterprise documents while providing relevant source context.
-
-**Pipeline**
-
-`Enterprise Documents → Chunking → Embeddings → ChromaDB → Retrieval → Local LLM → Answer`
-
-**Technologies**
-
-`Python` `FastAPI` `ChromaDB` `Sentence Transformers` `Ollama` `Qwen` `Vector Search`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Adaptive Cache Intelligence Simulator</h3>
+      <p>Simulates adaptive cache eviction mechanisms and optimization strategies.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Algorithms-grey?style=flat-square" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 AI Insider Threat Detection(On going)</h3>
+      <p>ML system that flags anomalous user behavior and potential insider threats.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+      <img src="https://img.shields.io/badge/Cybersecurity-grey?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📧 Email Spam & Phishing Detection</h3>
+      <p>NLP classifier that detects spam and phishing emails with high accuracy.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NLP-grey?style=flat-square" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎭 Deepfake Detection(On going)</h3>
+      <p>Computer vision model that identifies AI-manipulated images and videos.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/Computer Vision-grey?style=flat-square" />
+    </td>
+  </tr>
+  
+</table>
 
 ---
 
-### 📊 Data Center Monitoring & Log Analytics
+## 📊 GitHub Stats
 
-An enterprise monitoring solution for collecting and analyzing infrastructure/syslog data and visualizing system activity through dashboards.
+<div align="center">
 
-**Pipeline**
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=chandrakiran-05&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandrakiran-05&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F81F7" />
 
-`Syslog Server → FastAPI → Filebeat → Elasticsearch → Grafana`
-
-**Technologies**
-
-`Python` `FastAPI` `Filebeat` `Logstash` `Elasticsearch` `Grafana` `Docker` `Linux`
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🔥 Streak Stats
 
-### Languages
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<img src="https://streak-stats.demolab.com?user=chandrakiran-05&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=2F81F7&ring=2F81F7&fire=FF6B35&currStreakLabel=2F81F7" />
 
-### AI & Machine Learning
-
-![NVIDIA](https://img.shields.io/badge/NVIDIA_NeMo-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
-`Agentic AI` `AI Agents` `RAG` `LLMs` `Vector Search` `Embeddings` `Sentence Transformers`
-
-### Backend & APIs
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-`REST APIs` `Agent SDKs` `API Integration`
-
-### Databases & Search
-
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-
-`ChromaDB` `Vector Databases`
-
-### DevOps & Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-`WSL2` `Docker Compose`
-
-### Monitoring & Observability
-
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-`Elasticsearch` `Filebeat` `Logstash` `Syslog`
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+</div>
 
 ---
 
-## 💼 Experience
+## 🐍 Contribution Graph
 
-### Hewlett Packard Enterprise (HPE)
+<div align="center">
 
-**Software Engineering Intern**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sameer-rockey/sameer-rockey/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sameer-rockey/sameer-rockey/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/sameer-rockey/sameer-rockey/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
-Working on enterprise software and AI-related projects involving:
+</div>
 
-- Enterprise AI Agent Platforms
-- Agentic AI architectures
-- AI Agent SDK development
-- OpenClaw
-- NVIDIA NeMo/NIM
-- Python & FastAPI
-- Data-center monitoring
-- Enterprise log analytics
-- APIs and backend services
-- Linux and containerized environments
 
 ---
 
-## 🧠 Currently Exploring
+## 🤝 Connect With Me
 
-```text
-Agentic AI
-├── Multi-Agent Systems
-├── Agent Orchestration
-├── Agent SDK Design
-├── Tool Calling
-└── Enterprise AI Platforms
+<div align="center">
 
-Generative AI
-├── Retrieval-Augmented Generation
-├── Vector Databases
-├── Embeddings
-├── Local LLMs
-└── NVIDIA AI Stack
+| Platform | Link |
+|----------|------|
+| 💼 LinkedIn | [lepakshi-mahammad-sameer-6854a6300](https://www.linkedin.com/in/lepakshi-mahammad-sameer-engineering-student/) |
+| 🐙 GitHub | [sameer-rockey](https://github.com/sameer-rockey) |
+| 🌐 Portfolio | [your-portfolio.dev](https://your-portfolio.dev) *(coming soon)* |
+| 📧 Email | [sameerlepakshi93@gmail.com](mailto:sameerlepakshi93@gmail.com) |
 
-Software Engineering
-├── Backend Architecture
-├── REST APIs
-├── Plugin Systems
-├── Docker
-└── Distributed Systems
-```
+</div>
 
 ---
 
-## 📈 GitHub Stats
+## 🏅 Highlights
 
-![Sameer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sameer-rockey&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sameer-rockey&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=sameer-rockey&theme=tokyonight)
+- ☁️ **HPE Intern** — hands-on with enterprise cloud & infrastructure
 
 ---
 
-## 🏆 GitHub Profile
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=sameer-rockey&style=for-the-badge)
+*"The people who are crazy enough to think they can change the world are the ones who do."*
+**— Steve Jobs**
 
----
+<br/>
 
-## 🤝 Let's Connect
+![Wave](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
 
-I'm interested in collaborating on projects involving:
-
-- 🤖 Agentic AI
-- 🧠 Generative AI
-- 🏢 Enterprise AI
-- 📚 RAG Systems
-- ⚡ Backend Engineering
-- 🏗️ AI Platform Architecture
-- 📊 Data Center Automation & Monitoring
-
----
-
-### 💡 Developer Philosophy
-
-> **Build systems that don't just use AI — build platforms that make AI useful, scalable, and extensible.**
-
----
-
-⭐ **Thanks for visiting my profile!**
+</div>
